@@ -1,0 +1,20 @@
+{
+  "name": "stacks-clicker-types",
+  "version": "0.1.0",
+  "description": "TypeScript type definitions for Stacks Clicker ecosystem",
+  "main": "index.d.ts",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["stacks", "clicker", "types", "typescript"],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdekunleBamz/stacks-clicker-types.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
